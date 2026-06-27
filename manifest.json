@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Auto Pause on Mouse Leave",
+  "version": "1.0",
+  "description": "Pauses YouTube video when cursor leaves, resumes when it returns",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
