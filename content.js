@@ -20,7 +20,7 @@
     const video = getVideo();
     if (video && wasPlaying) {
       video.play().catch((err) => {
-        console.warn('Could not auto-resume:', err.message);
+        console.warn('Could not auto-resume:-', err.message);
       });
       wasPlaying = false;
       console.log('▶️ YouTube resumed (cursor returned)');
